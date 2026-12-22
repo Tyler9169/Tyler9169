@@ -35,7 +35,7 @@
 
 | 工具名称 | 用法与下载 |
 | --- | --- |
-| [YHL CUT · 剪辑工作台](https://github.com/Tyler9169/yhl-cut-studio) | 导入参考片，调整字幕、转场和混音，把喜欢的风格套给一批视频。 [播放四套样片](https://tyler9169.github.io/yhl-cut-studio/) · [下载工作台和 Skill](https://github.com/Tyler9169/yhl-cut-studio/archive/refs/heads/main.zip) |
+| [YHL CUT · 剪辑工作台](https://github.com/Tyler9169/yhl-cut-studio) | 导入参考片，调整字幕、转场和混音，把喜欢的风格套给一批视频。 [试填人物介绍 · 播放五套样片](https://tyler9169.github.io/yhl-cut-studio/) · [下载工作台和 Skill](https://github.com/Tyler9169/yhl-cut-studio/archive/refs/heads/main.zip) |
 | [短视频交付检查](https://github.com/Tyler9169/yhl-video-review) | 只改了字幕，混音也变了吗？用两条命令检查成片、比对音轨，再按版本记录反馈。 [审片清单](https://github.com/Tyler9169/yhl-video-review/blob/main/CHECKLIST.md) |
 | [动效镜头库](https://tyler9169.github.io/motion-shot-library/) | 预览文字入场、打字和镜头推拉效果，再看对应的代码。 [源码](https://github.com/Tyler9169/motion-shot-library) |
 | [拾流](https://github.com/Tyler9169/shiliu) | 在 Mac 上解析和下载网页视频，支持 HLS 和 DASH。 |
