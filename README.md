@@ -43,6 +43,7 @@
 
 | 项目 | 能做什么 |
 | --- | --- |
+| [短视频交付检查](https://github.com/Tyler9169/yhl-video-review) | 只改了字幕，混音也变了吗？用两条命令检查成片、比对音轨，再按版本记录反馈。 [审片清单](https://github.com/Tyler9169/yhl-video-review/blob/main/CHECKLIST.md) |
 | [动效镜头库](https://tyler9169.github.io/motion-shot-library/) | 预览文字入场、打字和镜头推拉效果，再看对应的代码。 [源码](https://github.com/Tyler9169/motion-shot-library) |
 | [拾流](https://github.com/Tyler9169/shiliu) | 在 Mac 上解析和下载网页视频，支持 HLS 和 DASH。 |
 | [本地工作台](https://github.com/Tyler9169/local-workbench) | 从同一个页面打开常用应用、网页和项目文件夹。 |
