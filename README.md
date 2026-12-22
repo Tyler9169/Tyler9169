@@ -4,6 +4,15 @@
 
 `AI 实测` · `Codex Skills` · `视频自动化` · `桌面工具` · `互动网页`
 
+## 我的个人网站
+
+<table>
+<tr>
+<td width="50%"><a href="https://tyler9169.github.io/yhl-portfolio-gz/"><img src="portrait.jpg" alt="粒子人像个人网站首页"><br><strong>粒子人像 · 看作品 →</strong></a><br>移动鼠标，让粒子散开再聚成肖像。 <a href="https://github.com/Tyler9169/yhl-portfolio-gz">源码</a></td>
+<td width="50%"><a href="https://tyler9169.github.io/axing-personal-site/v3/"><img src="isle.jpg" alt="小车版个人网站首页"><br><strong>小车漫游 · 上岛开车 →</strong></a><br>点「开始探索」，用方向键开车逛岛。 <a href="https://github.com/Tyler9169/axing-personal-site">源码</a></td>
+</tr>
+</table>
+
 <table><tr>
 <td width="38%"><a href="https://www.douyin.com/video/7703660893241904411"><img src="wild-ppt.png" alt="豆包做 PPT，30 秒学会"></a></td>
 <td>
@@ -37,8 +46,6 @@
 
 | 在线体验 | 玩法与源码 |
 | --- | --- |
-| [小车漫游](https://tyler9169.github.io/axing-personal-site/v3/) | 用方向键开车逛岛，驶入展厅看作品，按 M 切到全岛视角。 [源码](https://github.com/Tyler9169/axing-personal-site) |
-| [粒子人像](https://tyler9169.github.io/yhl-portfolio-gz/) | 移动鼠标，看看组成肖像的粒子如何散开、重聚。 [源码](https://github.com/Tyler9169/yhl-portfolio-gz) |
 | [今天穿什么](https://tyler9169.github.io/today-outfit/) | 用手机或电脑整理衣橱、试搭衣服，备份穿搭照片。 [源码](https://github.com/Tyler9169/today-outfit) |
 | [冬夜来信](https://tyler9169.github.io/winter-letter-christmas/) | 送给妈妈的圣诞贺卡，用触控或手势与画面互动。 [源码](https://github.com/Tyler9169/winter-letter-christmas) |
 
